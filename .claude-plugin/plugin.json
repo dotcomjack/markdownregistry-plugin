@@ -1,7 +1,7 @@
 {
-  "name": "markdownregistry",
+  "name": "markdownregistry-skills",
   "displayName": "Markdown Registry",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find an agent skill for a job, read the exact version before you install it, see what changed before you update, and check a skill somebody handed you.",
   "author": {
     "name": "Markdown Registry",
@@ -9,9 +9,18 @@
     "url": "https://markdownregistry.com"
   },
   "homepage": "https://markdownregistry.com/mcp/registry",
+  "documentationUrl": "https://markdownregistry.com/mcp/registry",
+  "supportUrl": "https://markdownregistry.com/contact",
+  "termsOfServiceUrl": "https://markdownregistry.com/terms",
   "privacyPolicyUrl": "https://markdownregistry.com/privacy#if-your-agent-uses-the-registry-s-agent-tools",
   "repository": "https://github.com/dotcomjack/markdownregistry-plugin",
   "license": "MIT",
-  "keywords": ["skills", "agent-skills", "SKILL.md", "AGENTS.md", "versions"],
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "SKILL.md",
+    "AGENTS.md",
+    "versions"
+  ],
   "icon": ".claude-plugin/icon.png"
 }

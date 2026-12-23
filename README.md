@@ -44,7 +44,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add dotcomjack/markdownregistry-plugin
-/plugin install markdownregistry@markdownregistry
+/plugin install markdownregistry-skills@markdownregistry
 ```
 
 In Cursor, or any app that takes a remote MCP server, add this address with no sign-in:
