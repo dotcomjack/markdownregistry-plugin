@@ -7,7 +7,11 @@ Agent skills change after you install them, and a copy somebody sends you may no
 - **See what changed before you update.** The changed lines of SKILL.md, which other files differ as of that saved version, and any check the newer version trips that yours did not.
 - **Check a skill somebody handed you.** Compare a file or a whole folder with the public versions saved in the registry.
 
-Try: "Find me a skill for filling in PDF forms", or "A teammate sent me this SKILL.md. Does it match a public version?"
+Try asking:
+
+- "Find me a skill for filling in PDF forms."
+- "What changed in my pdf skill since I installed it?"
+- "A teammate sent me this skill folder. Does it match a public version?"
 
 ## What is in it
 
