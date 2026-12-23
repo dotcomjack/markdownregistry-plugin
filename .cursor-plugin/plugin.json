@@ -1,7 +1,7 @@
 {
-  "name": "markdownregistry-skills",
+  "name": "markdownregistry",
   "displayName": "Markdown Registry",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Find an agent skill for a job, read the exact version before you install it, see what changed before you update, and check a skill somebody handed you.",
   "author": {
     "name": "Markdown Registry",
