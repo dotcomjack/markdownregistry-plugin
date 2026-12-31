@@ -28,7 +28,7 @@ The `markdownregistry` server holds public agent skills from GitHub and from web
 
 1. Call `what_changed` with the `ref` and `since` set to the version they have: its label, or the sha256 of their SKILL.md. It compares SKILL.md only.
 2. Call `skill_files` for the newer version and compare every other file with the installed copy, scripts included. These are the files as they were when that SKILL.md was saved. Scripts changed on GitHub since then are not shown, so say so.
-3. Show the changed lines of SKILL.md, the other files that changed, appeared or went away, and any fixed check the newer version trips that the old one did not.
+3. Show the changed lines of SKILL.md, the other files that changed, appeared or went away (say what each changed or new script does), and any fixed check the newer version trips that the old one did not.
 4. Tell them it replaces their copy, their own edits included. Write the newer version only after they have seen those changes and said yes.
 
 ## Limits to say out loud
