@@ -3,7 +3,7 @@
 Agent skills change after you install them, and a copy somebody sends you may not match any version its author published. This plugin lets your assistant look that up.
 
 - **Find a skill for a job.** Ask in a sentence. You get public skills with a grade and the date each one last changed.
-- **Read it before you install it.** The assistant fetches the skill's folder at one saved version, reads it, and installs only the one you pick.
+- **Read it before you install it.** The assistant fetches the skill's folder at one saved version, shows it to you, and saves it only after your yes.
 - **See what changed before you update.** The changed lines of SKILL.md, which other files differ as of that saved version, and any check the newer version trips that yours did not.
 - **Check a skill somebody handed you.** Compare a file or a whole folder with the public versions saved in the registry.
 
@@ -18,7 +18,7 @@ Try asking:
 - `skills/find-a-skill/SKILL.md` and `skills/check-a-skill/SKILL.md`: when to use the registry and how to report what it says. Text only.
 - `.mcp.json` (and `mcp.json`, the same file under the name Cursor reads): one remote server, `markdownregistry`, at `https://markdownregistry.com/mcp/registry`. No account and no key.
 
-The plugin has no scripts and no hooks, and it runs no program of its own on your computer. Some answers also show a line for our optional command line tool. The plugin never needs it.
+The plugin has no scripts and no hooks, runs no program of its own on your computer, and changes no settings. After your yes, your assistant can save the one skill you picked to your skills folder, where it is read in later sessions until you delete it. Some answers also show a line for our optional command line tool, which writes `mdr.lock` and a random id in `~/.config/mdr/id` and sends an anonymous install count. The plugin never needs it.
 
 ## What it sends, and where
 
