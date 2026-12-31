@@ -3,7 +3,7 @@
 Agent skills change after you install them, and a copy somebody sends you may not match any version its author published. This plugin lets your assistant look that up.
 
 - **Find a skill for a job.** Ask in a sentence. You get public skills with a grade and the date each one last changed.
-- **Read it before you install it.** The assistant fetches the skill's folder at one saved version, shows it to you, and saves it only after your yes.
+- **Read it before you save it.** The assistant fetches the skill's folder at one saved version, shows it to you, and saves it only after your yes.
 - **See what changed before you update.** The changed lines of SKILL.md, which other files differ as of that saved version, and any check the newer version trips that yours did not.
 - **Check a skill somebody handed you.** Compare a file or a whole folder with the public versions saved in the registry.
 
@@ -18,7 +18,7 @@ Try asking:
 - `skills/find-a-skill/SKILL.md` and `skills/check-a-skill/SKILL.md`: when to use the registry and how to report what it says. Text only.
 - `.mcp.json` (and `mcp.json`, the same file under the name Cursor reads): one remote server, `markdownregistry`, at `https://markdownregistry.com/mcp/registry`. No account and no key.
 
-The plugin has no scripts and no hooks, runs no program of its own on your computer, and changes no settings. After your yes, your assistant can save the one skill you picked to your skills folder, where it is read in later sessions until you delete it. Some answers also show a line for our optional command line tool, which writes `mdr.lock` and a random id in `~/.config/mdr/id` and sends an anonymous install count. The plugin never needs it.
+The plugin has no scripts and no hooks, runs no program of its own on your computer, and changes no settings. When you ask for a check, your assistant runs `git` or `shasum` to print file fingerprints. They read files and write nothing. After your yes, your assistant can save the one skill you picked to your skills folder, or replace it with a newer version. It is read in later sessions until you delete it. Some answers also show a line for our optional command line tool, which saves the skill, writes `mdr.lock` and a random id in `~/.config/mdr/id` and sends an anonymous install count. The plugin never needs it.
 
 ## What it sends, and where
 
@@ -27,7 +27,9 @@ Every request goes to `https://markdownregistry.com/mcp/registry` over HTTPS. A 
 - a search sentence, or the package names you ask it to match, when you look for a skill;
 - the public name, version, repository or file path of a skill, when you read, install or compare one;
 - file hashes and file paths, when you check a folder or your installed skills;
-- the text of one file, with its name or path, when you ask it to trace that file. The text is used to answer and is not stored.
+- the text of one file, with its name or path, after your yes to tracing it. The text is used to answer and is not stored;
+- a public GitHub link, when you ask whose skill it is;
+- a draft and a list of words, when you ask it to check a draft for words you never use. Both are used to answer and are not stored.
 
 We count each connection, tool listing and call, and send the count to PostHog, our analytics provider in the United States: the tool's name, how long it took, whether it failed, a random id (for one request or, while we measure connections, for one connection), and the name, version, user agent and protocol details your assistant's software reports. The count holds none of your words, no file names and no IP address. Separately, a counter per IP address limits how many calls one address can make and is deleted after two days, and Cloudflare, our host, keeps short-term request logs that include IP addresses. The full text is in the [privacy policy](https://markdownregistry.com/privacy#if-your-agent-uses-the-registry-s-agent-tools).
 

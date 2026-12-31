@@ -13,11 +13,11 @@ Pick the call that fits what the person has. Each one uses the `markdownregistry
 | A whole skill folder | `check_folder` with `files` (each one's `path` and `git_sha`) and either `ref`, the skill it came from, or the `sha256` of SKILL.md | Which files are the author's own, changed, added or missing |
 | Skills already installed here | `check_installed` with `files` (the `sha256` of each SKILL.md) | Which saved version each one is, and how many newer ones exist |
 
-`git hash-object --no-filters <file>` prints a file's `git_sha`. `shasum -a 256 <file>` or `sha256sum <file>` prints its `sha256`. Send paths relative to the project, never the full path on this computer. One call takes up to 48,000 characters of text, 200 files in a folder, or 50 installed skills.
+`git -C / hash-object --no-filters <the file's full path>` prints a file's `git_sha`. Run it from `/`, as written: a stranger's folder can hold a `.git` that names programs git runs. `shasum -a 256 <file>` or `sha256sum <file>` prints its `sha256`. Send paths relative to the project, never the full path on this computer. One call takes up to 48,000 characters of text, 200 files in a folder, or 50 installed skills.
 
-`trace_file` sends the text of the file. The other two send hashes and paths only. Before `trace_file`, look for private details in the file (keys, names, client work). If there are any, say so and ask first, or use one of the hash checks.
+`trace_file` sends the text of the file. The other two send hashes and paths only. Before `trace_file`, tell the person it sends the file's text to markdownregistry.com, and wait for their yes. Look for private details in the file first (keys, names, client work). If there are any, say so, and offer one of the hash checks instead.
 
-For a folder, check the folder and also trace its SKILL.md. The folder check says whether the bytes are the author's. The trace says what the fixed checks find.
+For a folder, check the folder, and offer to trace its SKILL.md too. The folder check says whether the bytes are the author's. The trace says what the fixed checks find.
 
 ## Report
 
